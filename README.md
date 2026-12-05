@@ -1,19 +1,19 @@
-# The World in One Day — Saturday 5 December 2026
+# news-image-20261205
 
-A newspaper front page drawn entirely in code. `main.py` (Python 3 standard
-library only) builds a 1024×1024 PNG with its own raster canvas, an embedded
-5×7 bitmap font, and its own PNG writer (zlib + struct) — no network, no
-external fonts or images.
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/spasysol/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/spasysol/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-The page sums up Saturday 5 December 2026: the World Cup draw in Washington
-leads, with 12 more drawn scenes (Ukraine, Gaza, climate, markets, AI, space,
-a winter storm, parliaments, flu season, Red Sea shipping, energy and awards
-season), a world map with 13 numbered pins and a pin guide, a UTC timeline,
-a statistics strip, and a one-line index taking the story count to 39 across
-12 regions. Every story carries a source outlet and a confidence mark
-(OFFICIAL / CONFIRMED / REPORTED / CLAIM); the footer date-check strip says
-the page was built on 5 Dec 2026 at 01:45 UTC from reports filed 4–5 Dec, and
-that no casualty figures or vote counts are asserted where not verified.
+A one-page newspaper front page for Saturday 5 December 2026, drawn entirely in Python stdlib: the World Cup draw leads 39 stories across 12 regions, with 13 drawn scenes, a pinned world map, a UTC timeline and a source and confidence mark on every story.
 
-Run: `MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py` — writes `out/entry.png`
-(1024×1024, under 1 MiB, byte-identical on repeat runs).
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py
+```
+
+Writes `out/entry.png` (1024×1024, under 1 MiB, byte-identical on repeat runs). No network, no external fonts or images: `main.py` (Python 3 standard library only) builds the PNG with its own raster canvas, an embedded 5×7 bitmap font, and its own PNG writer.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
